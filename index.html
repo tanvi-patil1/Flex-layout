@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Desktop Layout - Main Menu Highlighted</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f6f9;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    /* Top Row */
+    .top-row {
+      display: flex;
+      flex: 1;
+      max-height: 10%;
+    }
+
+    .header {
+      width: 20%;
+      background: #1e3a8a; /* Dark Blue */
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+    }
+
+    .nav-top {
+      width: 80%;
+      background: #60a5fa; /* Soft Blue */
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+    }
+
+    /* Hero Section */
+    .hero {
+      flex: 3;
+      background: #93c5fd; /* Light Blue */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #1e3a8a;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    /* Middle Section */
+    .middle-row {
+      display: flex;
+      flex: 3;
+    }
+
+    .main-menu {
+      width: 50%;
+      background: #f97316; /* Orange - to highlight importance */
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    .side-right {
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .image {
+      flex: 1;
+      background: #fcd34d; /* Yellow */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #7c3aed;
+      font-weight: bold;
+    }
+
+    .extra {
+      flex: 1;
+      background: #fde68a; /* Light Yellow */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #92400e;
+      font-weight: bold;
+    }
+
+    /* Banner */
+    .banner {
+      flex: 2;
+      background: #10b981; /* Teal */
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-row">
+      <div class="header">HEADER</div>
+      <div class="nav-top">NAV</div>
+    </div>
+    <div class="hero">HERO</div>
+    <div class="middle-row">
+      <div class="main-menu">MAIN MENU</div>
+      <div class="side-right">
+        <div class="image">IMAGE</div>
+        <div class="extra">EXTRA</div>
+      </div>
+    </div>
+    <div class="banner">BANNER</div>
+  </div>
+</body>
+</html>
